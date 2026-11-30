@@ -1,8 +1,8 @@
 {
  "category": "04_BUILDINGS",
- "assets": 49,
- "files": 3005,
- "bytes": 90241643,
+ "assets": 51,
+ "files": 3007,
+ "bytes": 90736739,
  "subcategories": [
   "Castles",
   "Factories",
@@ -505,6 +505,26 @@
    "files": 1,
    "bytes": 102880,
    "thumbnail": "04_BUILDINGS/Modern Buildings/greek-island-village-and-harbour-bell-wall-with-bell-f5bf5f78.thumb.webp"
+  },
+  {
+   "asset_id": "D3A-0001",
+   "name": "Covered Walkway Bay (Imperial China Palace and Garden)",
+   "subcategory": "Houses",
+   "kind": "model",
+   "license": "CC0 1.0 Universal",
+   "files": 1,
+   "bytes": 74356,
+   "thumbnail": "04_BUILDINGS/Houses/imperial-china-palace-and-garden-covered-walkway-bay-a5e8e636.thumb.webp"
+  },
+  {
+   "asset_id": "D3A-0003",
+   "name": "Hanok Main House (Korean Hanok Village and Street)",
+   "subcategory": "Houses",
+   "kind": "model",
+   "license": "CC0 1.0 Universal",
+   "files": 1,
+   "bytes": 420740,
+   "thumbnail": "04_BUILDINGS/Houses/korean-hanok-village-and-street-hanok-main-house-58d31dd2.thumb.webp"
   }
  ]
 }

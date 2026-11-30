@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-23T04:46:04.513Z",
+ "generated": "2026-11-30T04:48:38.175Z",
  "policy": {
   "licences": [
    "CC0 1.0",
@@ -15,14 +15,14 @@
  "holdings": [
   {
    "source": "3dassets",
-   "assets": 359,
-   "files": 359,
-   "bytes": 172183020,
+   "assets": 370,
+   "files": 370,
+   "bytes": 173715124,
    "licenses": [
     "CC0 1.0 Universal"
    ],
    "creators": 1,
-   "megabytes": 164.2
+   "megabytes": 165.7
   },
   {
    "source": "polyhaven",
@@ -61,16 +61,16 @@
  "runs": [
   {
    "source": "3dassets",
-   "at": "2026-11-23T04:46:02.786Z",
-   "downloaded": 23,
-   "skipped_already_indexed": 234,
+   "at": "2026-11-30T04:48:36.710Z",
+   "downloaded": 11,
+   "skipped_already_indexed": 153,
    "api": "https://3dassets.dev/api/v1/assets",
    "license": "CC0 1.0 Universal (per-asset licence recorded)",
    "note": "Fetched through the public discovery API; the CDN URL is immutable and cached, so each model is downloaded once."
   },
   {
    "source": "polyhaven",
-   "at": "2026-11-23T04:46:02.786Z",
+   "at": "2026-11-30T04:48:36.711Z",
    "models": 0,
    "hdris": 0,
    "api": "https://api.polyhaven.com",
@@ -78,14 +78,14 @@
   },
   {
    "source": "ambientcg",
-   "at": "2026-11-23T04:46:04.466Z",
+   "at": "2026-11-30T04:48:38.085Z",
    "materials": 0,
    "license": "CC0 1.0 Universal",
    "note": "1K JPG PBR sets, extracted; the zip is removed after successful extraction."
   },
   {
    "source": "kenney",
-   "at": "2026-11-23T04:46:04.466Z",
+   "at": "2026-11-30T04:48:38.085Z",
    "packs": 0,
    "license": "CC0 1.0 Universal",
    "note": "Signed download links are requested per pack; the archive is extracted and then removed."

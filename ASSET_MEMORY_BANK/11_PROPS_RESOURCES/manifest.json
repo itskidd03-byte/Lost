@@ -1,8 +1,8 @@
 {
  "category": "11_PROPS_RESOURCES",
- "assets": 67,
- "files": 1837,
- "bytes": 93696286,
+ "assets": 68,
+ "files": 1838,
+ "bytes": 93729294,
  "subcategories": [
   "",
   "Tools",
@@ -691,6 +691,16 @@
    "files": 1,
    "bytes": 965484,
    "thumbnail": "11_PROPS_RESOURCES/Vehicles/car-park-and-road-vehicle-fleet-five-door-hatchback-18f81884.thumb.webp"
+  },
+  {
+   "asset_id": "D3A-0008",
+   "name": "Paint Robot With Bell Atomiser (Car Factory Production Line)",
+   "subcategory": "",
+   "kind": "model",
+   "license": "CC0 1.0 Universal",
+   "files": 1,
+   "bytes": 33008,
+   "thumbnail": "11_PROPS_RESOURCES/car-factory-production-line-paint-robot-with-bell-atom-aa171e75.thumb.webp"
   }
  ]
 }

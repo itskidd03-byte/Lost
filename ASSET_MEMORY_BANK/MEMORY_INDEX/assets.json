@@ -216670,5 +216670,582 @@
   "summary": "Straight 4 m asphalt road tile with a dashed centre line and lane edge lines, for pixel art city streets in Unity, Godot, Unreal, three.js and Blender.",
   "ai_generated": true,
   "dimensions_m": "4 x 0.14 x 4"
+ },
+ {
+  "asset_id": "D3A-0001",
+  "source": "3dassets",
+  "source_id": "36167",
+  "name": "Covered Walkway Bay (Imperial China Palace and Garden)",
+  "category": "04_BUILDINGS",
+  "subcategory": "Houses",
+  "creator": "3D Assets",
+  "source_repository": "https://3dassets.dev/assets/imperial-china-palace-and-garden-covered-walkway-bay-a5e8e636",
+  "download_url": "https://cdn.3dassets.dev/assets/36167/v1/model.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution_required": false,
+  "attribution_text": "",
+  "kind": "model",
+  "tags": [
+   "Historical",
+   "Stylized",
+   "Exterior",
+   "Modular"
+  ],
+  "files": [
+   {
+    "path": "04_BUILDINGS/Houses/imperial-china-palace-and-garden-covered-walkway-bay-a5e8e636.glb",
+    "bytes": 74356,
+    "sha256": "49e1ed0702ae9a3fbbf5df4b2a4fbbad049d95eccebaea9af637366ad8bfb841",
+    "status": "valid",
+    "triangles": 3072,
+    "meshes": 5,
+    "materials": 5,
+    "textures": 0,
+    "animations": [],
+    "extensions": [
+     "KHR_mesh_quantization"
+    ],
+    "format": "glb"
+   }
+  ],
+  "bytes": 74356,
+  "formats": [
+   "glb"
+  ],
+  "polygons": 3072,
+  "textures": "",
+  "animations": [],
+  "thumbnail": "04_BUILDINGS/Houses/imperial-china-palace-and-garden-covered-walkway-bay-a5e8e636.thumb.webp",
+  "validation": "valid",
+  "summary": "A 4 m bay of covered garden walkway: lacquered columns both sides, a seat rail against the balustrade and a tiled gable canopy with lifted eaves.",
+  "ai_generated": true,
+  "dimensions_m": "4.1 x 4.34 x 3.9"
+ },
+ {
+  "asset_id": "D3A-0002",
+  "source": "3dassets",
+  "source_id": "36166",
+  "name": "Palace Wall Moon Gate (Imperial China Palace and Garden)",
+  "category": "05_CONSTRUCTION",
+  "subcategory": "Structural Pieces",
+  "creator": "3D Assets",
+  "source_repository": "https://3dassets.dev/assets/imperial-china-palace-and-garden-palace-wall-moon-gate-a6732c7f",
+  "download_url": "https://cdn.3dassets.dev/assets/36166/v1/model.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution_required": false,
+  "attribution_text": "",
+  "kind": "model",
+  "tags": [
+   "Historical",
+   "Stylized",
+   "Exterior",
+   "Animated"
+  ],
+  "files": [
+   {
+    "path": "05_CONSTRUCTION/Structural Pieces/imperial-china-palace-and-garden-palace-wall-moon-gate-a6732c7f.glb",
+    "bytes": 58760,
+    "sha256": "9374dfded6fd18e0bdaee1325bb9df8a2c5f3335e5ad88fbed08d0dd46a3a92e",
+    "status": "valid",
+    "triangles": 2240,
+    "meshes": 6,
+    "materials": 6,
+    "textures": 0,
+    "animations": [
+     "open",
+     "close"
+    ],
+    "extensions": [
+     "KHR_mesh_quantization"
+    ],
+    "format": "glb"
+   }
+  ],
+  "bytes": 58760,
+  "formats": [
+   "glb"
+  ],
+  "polygons": 2240,
+  "textures": "",
+  "animations": [
+   "open",
+   "close"
+  ],
+  "thumbnail": "05_CONSTRUCTION/Structural Pieces/imperial-china-palace-and-garden-palace-wall-moon-gate-a6732c7f.thumb.webp",
+  "validation": "valid",
+  "summary": "A wall bay with a circular moon gate cut through it, its stone rim laid as a ring of voussoirs and a round headed timber leaf swinging in the opening.",
+  "ai_generated": true,
+  "dimensions_m": "4.1 x 3.58 x 0.66"
+ },
+ {
+  "asset_id": "D3A-0003",
+  "source": "3dassets",
+  "source_id": "38035",
+  "name": "Hanok Main House (Korean Hanok Village and Street)",
+  "category": "04_BUILDINGS",
+  "subcategory": "Houses",
+  "creator": "3D Assets",
+  "source_repository": "https://3dassets.dev/assets/korean-hanok-village-and-street-hanok-main-house-58d31dd2",
+  "download_url": "https://cdn.3dassets.dev/assets/38035/v1/model.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution_required": false,
+  "attribution_text": "",
+  "kind": "model",
+  "tags": [
+   "Historical",
+   "Realistic",
+   "Exterior",
+   "Animated"
+  ],
+  "files": [
+   {
+    "path": "04_BUILDINGS/Houses/korean-hanok-village-and-street-hanok-main-house-58d31dd2.glb",
+    "bytes": 420740,
+    "sha256": "84117fc43ce7b59cc68469424dba69651a81343a21662d25506f0d21d244e8ea",
+    "status": "valid",
+    "triangles": 17924,
+    "meshes": 14,
+    "materials": 8,
+    "textures": 0,
+    "animations": [
+     "open",
+     "close"
+    ],
+    "extensions": [
+     "KHR_mesh_quantization"
+    ],
+    "format": "glb"
+   }
+  ],
+  "bytes": 420740,
+  "formats": [
+   "glb"
+  ],
+  "polygons": 17924,
+  "textures": "",
+  "animations": [
+   "open",
+   "close"
+  ],
+  "thumbnail": "04_BUILDINGS/Houses/korean-hanok-village-and-street-hanok-main-house-58d31dd2.thumb.webp",
+  "validation": "valid",
+  "summary": "A three bay timber framed hanok on a stone plinth: an open maru floor in the middle, a papered room each side and a hip and gable tiled roof on exposed rafters.",
+  "ai_generated": true,
+  "dimensions_m": "11.2 x 5.718 x 7.963"
+ },
+ {
+  "asset_id": "D3A-0004",
+  "source": "3dassets",
+  "source_id": "36338",
+  "name": "Low Poly Civilian Walking (Low Poly Character Figures)",
+  "category": "01_CHARACTERS",
+  "subcategory": "Civilians",
+  "creator": "3D Assets",
+  "source_repository": "https://3dassets.dev/assets/low-poly-character-figures-civilian-walking-06de0354",
+  "download_url": "https://cdn.3dassets.dev/assets/36338/v1/model.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution_required": false,
+  "attribution_text": "",
+  "kind": "model",
+  "tags": [
+   "Modern",
+   "Low Poly",
+   "Exterior"
+  ],
+  "files": [
+   {
+    "path": "01_CHARACTERS/Civilians/low-poly-character-figures-civilian-walking-06de0354.glb",
+    "bytes": 60412,
+    "sha256": "377f0d6db652dd6fad166f7f19f906b4c42fd32e9017d9de6aefcee5613d1637",
+    "status": "valid",
+    "triangles": 1189,
+    "meshes": 4,
+    "materials": 4,
+    "textures": 0,
+    "animations": [],
+    "extensions": [
+     "KHR_mesh_quantization"
+    ],
+    "format": "glb"
+   }
+  ],
+  "bytes": 60412,
+  "formats": [
+   "glb"
+  ],
+  "polygons": 1189,
+  "textures": "",
+  "animations": [],
+  "thumbnail": "01_CHARACTERS/Civilians/low-poly-character-figures-civilian-walking-06de0354.thumb.webp",
+  "validation": "valid",
+  "summary": "Adult civilian in mid stride, opposite arm and leg swung, for a walking crowd frozen in place.",
+  "ai_generated": true,
+  "dimensions_m": "0.577 x 1.728 x 1.047"
+ },
+ {
+  "asset_id": "D3A-0005",
+  "source": "3dassets",
+  "source_id": "36366",
+  "name": "Low Poly Soldier Standing At Ease (Low Poly Character Figures)",
+  "category": "01_CHARACTERS",
+  "subcategory": "Soldiers",
+  "creator": "3D Assets",
+  "source_repository": "https://3dassets.dev/assets/low-poly-character-figures-soldier-standing-at-ease-d4abaeb5",
+  "download_url": "https://cdn.3dassets.dev/assets/36366/v1/model.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution_required": false,
+  "attribution_text": "",
+  "kind": "model",
+  "tags": [
+   "Modern",
+   "Low Poly",
+   "Exterior"
+  ],
+  "files": [
+   {
+    "path": "01_CHARACTERS/Soldiers/low-poly-character-figures-soldier-standing-at-ease-d4abaeb5.glb",
+    "bytes": 64336,
+    "sha256": "dca29317350242feabfc32b36d9862d60b0456e782f6bfa74c33e0092a28f4f1",
+    "status": "valid",
+    "triangles": 1270,
+    "meshes": 4,
+    "materials": 4,
+    "textures": 0,
+    "animations": [],
+    "extensions": [
+     "KHR_mesh_quantization"
+    ],
+    "format": "glb"
+   }
+  ],
+  "bytes": 64336,
+  "formats": [
+   "glb"
+  ],
+  "polygons": 1270,
+  "textures": "",
+  "animations": [],
+  "thumbnail": "01_CHARACTERS/Soldiers/low-poly-character-figures-soldier-standing-at-ease-d4abaeb5.thumb.webp",
+  "validation": "valid",
+  "summary": "Generic soldier standing at ease, feet apart and hands behind the back, in plain field kit.",
+  "ai_generated": true,
+  "dimensions_m": "0.572 x 1.761 x 0.35"
+ },
+ {
+  "asset_id": "D3A-0006",
+  "source": "3dassets",
+  "source_id": "30220",
+  "name": "Red kangaroo (Realistic Wild Animals HD)",
+  "category": "01_CHARACTERS",
+  "subcategory": "Animals",
+  "creator": "3D Assets",
+  "source_repository": "https://3dassets.dev/assets/exotic-wildlife-hd-red-kangaroo-14d31816",
+  "download_url": "https://cdn.3dassets.dev/assets/30220/v1/model.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution_required": false,
+  "attribution_text": "",
+  "kind": "model",
+  "tags": [
+   "Modern",
+   "Realistic",
+   "Exterior"
+  ],
+  "files": [
+   {
+    "path": "01_CHARACTERS/Animals/exotic-wildlife-hd-red-kangaroo-14d31816.glb",
+    "bytes": 306664,
+    "sha256": "8dbf3ab9421d3242b194e4da5a6273efe9ff2391b93eb88672207fcc851d417f",
+    "status": "valid",
+    "triangles": 16792,
+    "meshes": 5,
+    "materials": 5,
+    "textures": 1,
+    "animations": [],
+    "extensions": [
+     "EXT_texture_webp",
+     "KHR_mesh_quantization"
+    ],
+    "format": "glb"
+   }
+  ],
+  "bytes": 306664,
+  "formats": [
+   "glb"
+  ],
+  "polygons": 16792,
+  "textures": 1,
+  "animations": [],
+  "thumbnail": "01_CHARACTERS/Animals/exotic-wildlife-hd-red-kangaroo-14d31816.thumb.webp",
+  "validation": "valid",
+  "summary": "Red kangaroo standing upright on its hind feet and tail, with heavy thighs, long feet and small forelimbs held at the chest.",
+  "ai_generated": true,
+  "dimensions_m": "0.49 x 1.734 x 1.58"
+ },
+ {
+  "asset_id": "D3A-0007",
+  "source": "3dassets",
+  "source_id": "30202",
+  "name": "Plains zebra (Realistic Wild Animals HD)",
+  "category": "01_CHARACTERS",
+  "subcategory": "Animals",
+  "creator": "3D Assets",
+  "source_repository": "https://3dassets.dev/assets/exotic-wildlife-hd-plains-zebra-5dea27b5",
+  "download_url": "https://cdn.3dassets.dev/assets/30202/v1/model.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution_required": false,
+  "attribution_text": "",
+  "kind": "model",
+  "tags": [
+   "Modern",
+   "Realistic",
+   "Exterior"
+  ],
+  "files": [
+   {
+    "path": "01_CHARACTERS/Animals/exotic-wildlife-hd-plains-zebra-5dea27b5.glb",
+    "bytes": 377476,
+    "sha256": "f899a6a5f0e4fd42dc2cebc8d48708f2e699116a8c8506f49889ffbb70e9bc3b",
+    "status": "valid",
+    "triangles": 18076,
+    "meshes": 5,
+    "materials": 5,
+    "textures": 1,
+    "animations": [],
+    "extensions": [
+     "EXT_texture_webp",
+     "KHR_mesh_quantization"
+    ],
+    "format": "glb"
+   }
+  ],
+  "bytes": 377476,
+  "formats": [
+   "glb"
+  ],
+  "polygons": 18076,
+  "textures": 1,
+  "animations": [],
+  "thumbnail": "01_CHARACTERS/Animals/exotic-wildlife-hd-plains-zebra-5dea27b5.thumb.webp",
+  "validation": "valid",
+  "summary": "Plains zebra standing, striped from the muzzle to the rump in the broad bands of the plains race, 1.35 m at the shoulder.",
+  "ai_generated": true,
+  "dimensions_m": "0.556 x 1.906 x 2.332"
+ },
+ {
+  "asset_id": "D3A-0008",
+  "source": "3dassets",
+  "source_id": "27813",
+  "name": "Paint Robot With Bell Atomiser (Car Factory Production Line)",
+  "category": "11_PROPS_RESOURCES",
+  "subcategory": "",
+  "creator": "3D Assets",
+  "source_repository": "https://3dassets.dev/assets/car-factory-production-line-paint-robot-with-bell-atom-aa171e75",
+  "download_url": "https://cdn.3dassets.dev/assets/27813/v1/model.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution_required": false,
+  "attribution_text": "",
+  "kind": "model",
+  "tags": [
+   "Modern",
+   "Stylized",
+   "Interior",
+   "Kit / Set",
+   "Animated"
+  ],
+  "files": [
+   {
+    "path": "11_PROPS_RESOURCES/car-factory-production-line-paint-robot-with-bell-atom-aa171e75.glb",
+    "bytes": 33008,
+    "sha256": "44c30de1d0ea72f20993ac76f98fc17963d9556d7c1c919e65241159c418c5d5",
+    "status": "valid",
+    "triangles": 1284,
+    "meshes": 5,
+    "materials": 3,
+    "textures": 0,
+    "animations": [
+     "base-spin",
+     "arm-swing",
+     "bell-spin"
+    ],
+    "extensions": [
+     "KHR_mesh_quantization"
+    ],
+    "format": "glb"
+   }
+  ],
+  "bytes": 33008,
+  "formats": [
+   "glb"
+  ],
+  "polygons": 1284,
+  "textures": "",
+  "animations": [
+   "base-spin",
+   "arm-swing",
+   "bell-spin"
+  ],
+  "thumbnail": "11_PROPS_RESOURCES/car-factory-production-line-paint-robot-with-bell-atom-aa171e75.thumb.webp",
+  "validation": "valid",
+  "summary": "Free 3D model of a paint shop robot with a rotary bell atomiser on the wrist, a six axis painting robot for a car factory game asset kit.",
+  "ai_generated": true,
+  "dimensions_m": "1.1 x 2.42 x 3.12"
+ },
+ {
+  "asset_id": "D3A-0009",
+  "source": "3dassets",
+  "source_id": "35448",
+  "name": "Shirt on a hanger (Clothing Rail and Wardrobe)",
+  "category": "06_FURNITURE",
+  "subcategory": "Bedroom",
+  "creator": "3D Assets",
+  "source_repository": "https://3dassets.dev/assets/clothing-rail-and-wardrobe-shirt-on-hanger-962569c5",
+  "download_url": "https://cdn.3dassets.dev/assets/35448/v1/model.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution_required": false,
+  "attribution_text": "",
+  "kind": "model",
+  "tags": [
+   "Modern",
+   "Realistic",
+   "Interior"
+  ],
+  "files": [
+   {
+    "path": "06_FURNITURE/Bedroom/clothing-rail-and-wardrobe-shirt-on-hanger-962569c5.glb",
+    "bytes": 59520,
+    "sha256": "0cb829abe2b0a8549dc15e26b1f60ba2ae374376303fab8a3b43266484db3e0a",
+    "status": "valid",
+    "triangles": 1364,
+    "meshes": 4,
+    "materials": 4,
+    "textures": 0,
+    "animations": [],
+    "extensions": [
+     "KHR_mesh_quantization"
+    ],
+    "format": "glb"
+   }
+  ],
+  "bytes": 59520,
+  "formats": [
+   "glb"
+  ],
+  "polygons": 1364,
+  "textures": "",
+  "animations": [],
+  "thumbnail": "06_FURNITURE/Bedroom/clothing-rail-and-wardrobe-shirt-on-hanger-962569c5.thumb.webp",
+  "validation": "valid",
+  "summary": "An off white cotton shirt on a shaped beech hanger: shoulders, a straight body, long sleeves with cuffs, a stand collar and a buttoned placket down the front with five modelled buttons.",
+  "ai_generated": true,
+  "dimensions_m": "0.624 x 0.851 x 0.15"
+ },
+ {
+  "asset_id": "D3A-0010",
+  "source": "3dassets",
+  "source_id": "24320",
+  "name": "Red Apple (Food, Fresh Produce and Groceries)",
+  "category": "07_FOOD",
+  "subcategory": "Fruits",
+  "creator": "3D Assets",
+  "source_repository": "https://3dassets.dev/assets/fresh-produce-and-groceries-apple-red-5bd9c939",
+  "download_url": "https://cdn.3dassets.dev/assets/24320/v1/model.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution_required": false,
+  "attribution_text": "",
+  "kind": "model",
+  "tags": [
+   "Modern",
+   "Realistic",
+   "Interior"
+  ],
+  "files": [
+   {
+    "path": "07_FOOD/Fruits/fresh-produce-and-groceries-apple-red-5bd9c939.glb",
+    "bytes": 58968,
+    "sha256": "4c9ea7b353a201b63be6c80a5d6eb83383d3216f3a1d97c1ad26bcea80eab167",
+    "status": "valid",
+    "triangles": 1176,
+    "meshes": 3,
+    "materials": 3,
+    "textures": 0,
+    "animations": [],
+    "extensions": [
+     "KHR_mesh_quantization"
+    ],
+    "format": "glb"
+   }
+  ],
+  "bytes": 58968,
+  "formats": [
+   "glb"
+  ],
+  "polygons": 1176,
+  "textures": "",
+  "animations": [],
+  "thumbnail": "07_FOOD/Fruits/fresh-produce-and-groceries-apple-red-5bd9c939.thumb.webp",
+  "validation": "valid",
+  "summary": "Red eating apple with five soft lobes revolved from a rounded body profile, a dimpled well at each pole, a woody stalk and one leaf.",
+  "ai_generated": true,
+  "dimensions_m": "0.076 x 0.102 x 0.077"
+ },
+ {
+  "asset_id": "D3A-0011",
+  "source": "3dassets",
+  "source_id": "37285",
+  "name": "Crushed ice tray (Fish Market and Trawler Quay)",
+  "category": "07_FOOD",
+  "subcategory": "Meat",
+  "creator": "3D Assets",
+  "source_repository": "https://3dassets.dev/assets/fish-market-and-trawler-quay-fish-market-and-trawler-q-10f8c307",
+  "download_url": "https://cdn.3dassets.dev/assets/37285/v1/model.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution_required": false,
+  "attribution_text": "",
+  "kind": "model",
+  "tags": [
+   "Modern",
+   "Realistic",
+   "Interior"
+  ],
+  "files": [
+   {
+    "path": "07_FOOD/Meat/fish-market-and-trawler-quay-fish-market-and-trawler-q-10f8c307.glb",
+    "bytes": 17864,
+    "sha256": "ea0a8067818a3dc0bc899f7e6975d3a476b43f385f70b0db9a07b4783ea80be8",
+    "status": "valid",
+    "triangles": 384,
+    "meshes": 2,
+    "materials": 2,
+    "textures": 0,
+    "animations": [],
+    "extensions": [
+     "KHR_mesh_quantization"
+    ],
+    "format": "glb"
+   }
+  ],
+  "bytes": 17864,
+  "formats": [
+   "glb"
+  ],
+  "polygons": 384,
+  "textures": "",
+  "animations": [],
+  "thumbnail": "07_FOOD/Meat/fish-market-and-trawler-quay-fish-market-and-trawler-q-10f8c307.thumb.webp",
+  "validation": "valid",
+  "summary": "A stackable tray of crushed flake ice as it comes off the plant, with a broken surface rather than a flat block, for topping a slab or packing a box.",
+  "ai_generated": true,
+  "dimensions_m": "0.686 x 0.262 x 0.486"
  }
 ]

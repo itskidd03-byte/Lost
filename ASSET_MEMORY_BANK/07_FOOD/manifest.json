@@ -1,8 +1,8 @@
 {
  "category": "07_FOOD",
- "assets": 31,
- "files": 1047,
- "bytes": 19818265,
+ "assets": 33,
+ "files": 1049,
+ "bytes": 19895097,
  "subcategories": [
   "Bread",
   "Cooking Equipment",
@@ -325,6 +325,26 @@
    "files": 1,
    "bytes": 30432,
    "thumbnail": "07_FOOD/Prepared Meals/medieval-tournament-and-jousting-ground-ale-jugs-11c884d9.thumb.webp"
+  },
+  {
+   "asset_id": "D3A-0010",
+   "name": "Red Apple (Food, Fresh Produce and Groceries)",
+   "subcategory": "Fruits",
+   "kind": "model",
+   "license": "CC0 1.0 Universal",
+   "files": 1,
+   "bytes": 58968,
+   "thumbnail": "07_FOOD/Fruits/fresh-produce-and-groceries-apple-red-5bd9c939.thumb.webp"
+  },
+  {
+   "asset_id": "D3A-0011",
+   "name": "Crushed ice tray (Fish Market and Trawler Quay)",
+   "subcategory": "Meat",
+   "kind": "model",
+   "license": "CC0 1.0 Universal",
+   "files": 1,
+   "bytes": 17864,
+   "thumbnail": "07_FOOD/Meat/fish-market-and-trawler-quay-fish-market-and-trawler-q-10f8c307.thumb.webp"
   }
  ]
 }

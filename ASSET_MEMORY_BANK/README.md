@@ -4,7 +4,7 @@ Permanent, reusable game-development asset warehouse. These are **actual files**
 (`.glb`, `.gltf`, PBR map sets, sprites, HUD art, audio, HDRIs), verified after
 download and indexed — not links.
 
-**481 assets · 24239 files · 618.3 MB** — all CC0 1.0
+**492 assets · 24250 files · 619.8 MB** — all CC0 1.0
 (public domain): free for commercial use, no attribution required.
 
 Start at `MEMORY_INDEX/catalog.csv` (one row per file: licence, creator, source
@@ -18,17 +18,17 @@ from the index by `tools/asset-bank/build-gallery.mjs`.
 
 | Category | Assets | Files | Size |
 | --- | ---: | ---: | ---: |
-| `01_CHARACTERS` | 57 | 276 | 36.4 MB |
+| `01_CHARACTERS` | 61 | 280 | 37.2 MB |
 | `02_ANIMATIONS` | 0 | 0 | 0.0 MB |
 | `03_MILITARY` | 34 | 240 | 19.8 MB |
-| `04_BUILDINGS` | 49 | 3005 | 86.1 MB |
-| `05_CONSTRUCTION` | 1 | 1 | 0.4 MB |
-| `06_FURNITURE` | 20 | 1332 | 29.4 MB |
-| `07_FOOD` | 31 | 1047 | 18.9 MB |
+| `04_BUILDINGS` | 51 | 3007 | 86.5 MB |
+| `05_CONSTRUCTION` | 2 | 2 | 0.5 MB |
+| `06_FURNITURE` | 21 | 1333 | 29.5 MB |
+| `07_FOOD` | 33 | 1049 | 19.0 MB |
 | `08_ENVIRONMENT` | 69 | 3152 | 127.6 MB |
 | `09_TERRAIN` | 10 | 49 | 46.6 MB |
 | `10_ROADS_INFRASTRUCTURE` | 29 | 511 | 8.1 MB |
-| `11_PROPS_RESOURCES` | 67 | 1837 | 89.4 MB |
+| `11_PROPS_RESOURCES` | 68 | 1838 | 89.4 MB |
 | `12_TEXTURES_MATERIALS` | 21 | 187 | 68.1 MB |
 | `13_GRAPHICS_UI` | 43 | 11688 | 30.6 MB |
 | `14_LIGHTING_EFFECTS` | 42 | 251 | 43.3 MB |

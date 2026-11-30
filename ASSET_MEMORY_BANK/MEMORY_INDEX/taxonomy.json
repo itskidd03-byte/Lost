@@ -1,11 +1,11 @@
 {
   "01_CHARACTERS": {
     "Humans": 14,
-    "Soldiers": 7,
-    "Civilians": 3,
+    "Soldiers": 8,
+    "Civilians": 4,
     "Fantasy Characters": 1,
     "Monsters": 4,
-    "Animals": 28,
+    "Animals": 30,
     "Creatures": 0,
     "NPCs": 0,
     "Character Skins": 0,
@@ -46,7 +46,7 @@
     "Military Props": 0
   },
   "04_BUILDINGS": {
-    "Houses": 8,
+    "Houses": 10,
     "Castles": 3,
     "Fortresses": 1,
     "Shops": 7,
@@ -73,10 +73,10 @@
     "Bridges": 0,
     "Foundations": 0,
     "Pillars": 0,
-    "Structural Pieces": 1
+    "Structural Pieces": 2
   },
   "06_FURNITURE": {
-    "Bedroom": 3,
+    "Bedroom": 4,
     "Living Room": 1,
     "Kitchen": 1,
     "Bathroom": 0,
@@ -90,9 +90,9 @@
     "_other": 7
   },
   "07_FOOD": {
-    "Fruits": 4,
+    "Fruits": 5,
     "Vegetables": 3,
-    "Meat": 2,
+    "Meat": 3,
     "Bread": 1,
     "Prepared Meals": 13,
     "Drinks": 3,
@@ -149,7 +149,7 @@
     "Metals": 0,
     "Crafting Materials": 0,
     "Collectibles": 0,
-    "_other": 66
+    "_other": 67
   },
   "12_TEXTURES_MATERIALS": {
     "PBR Materials": 20,

@@ -1,8 +1,8 @@
 {
  "category": "01_CHARACTERS",
- "assets": 57,
- "files": 276,
- "bytes": 38194285,
+ "assets": 61,
+ "files": 280,
+ "bytes": 39003173,
  "subcategories": [
   "Animals",
   "Civilians",
@@ -581,6 +581,46 @@
    "files": 1,
    "bytes": 409684,
    "thumbnail": "01_CHARACTERS/Animals/primeval-frontier-tyrannosaurus-rex-54d1b3b3.thumb.webp"
+  },
+  {
+   "asset_id": "D3A-0004",
+   "name": "Low Poly Civilian Walking (Low Poly Character Figures)",
+   "subcategory": "Civilians",
+   "kind": "model",
+   "license": "CC0 1.0 Universal",
+   "files": 1,
+   "bytes": 60412,
+   "thumbnail": "01_CHARACTERS/Civilians/low-poly-character-figures-civilian-walking-06de0354.thumb.webp"
+  },
+  {
+   "asset_id": "D3A-0005",
+   "name": "Low Poly Soldier Standing At Ease (Low Poly Character Figures)",
+   "subcategory": "Soldiers",
+   "kind": "model",
+   "license": "CC0 1.0 Universal",
+   "files": 1,
+   "bytes": 64336,
+   "thumbnail": "01_CHARACTERS/Soldiers/low-poly-character-figures-soldier-standing-at-ease-d4abaeb5.thumb.webp"
+  },
+  {
+   "asset_id": "D3A-0006",
+   "name": "Red kangaroo (Realistic Wild Animals HD)",
+   "subcategory": "Animals",
+   "kind": "model",
+   "license": "CC0 1.0 Universal",
+   "files": 1,
+   "bytes": 306664,
+   "thumbnail": "01_CHARACTERS/Animals/exotic-wildlife-hd-red-kangaroo-14d31816.thumb.webp"
+  },
+  {
+   "asset_id": "D3A-0007",
+   "name": "Plains zebra (Realistic Wild Animals HD)",
+   "subcategory": "Animals",
+   "kind": "model",
+   "license": "CC0 1.0 Universal",
+   "files": 1,
+   "bytes": 377476,
+   "thumbnail": "01_CHARACTERS/Animals/exotic-wildlife-hd-plains-zebra-5dea27b5.thumb.webp"
   }
  ]
 }

@@ -1498,5 +1498,47 @@
   "asset_id": "D3A-0021",
   "model": "Five-door hatchback (Car Park and Road Vehicle Fleet)",
   "path": "11_PROPS_RESOURCES/Vehicles/car-park-and-road-vehicle-fleet-five-door-hatchback-18f81884.glb"
+ },
+ {
+  "clip": "open",
+  "asset_id": "D3A-0002",
+  "model": "Palace Wall Moon Gate (Imperial China Palace and Garden)",
+  "path": "05_CONSTRUCTION/Structural Pieces/imperial-china-palace-and-garden-palace-wall-moon-gate-a6732c7f.glb"
+ },
+ {
+  "clip": "close",
+  "asset_id": "D3A-0002",
+  "model": "Palace Wall Moon Gate (Imperial China Palace and Garden)",
+  "path": "05_CONSTRUCTION/Structural Pieces/imperial-china-palace-and-garden-palace-wall-moon-gate-a6732c7f.glb"
+ },
+ {
+  "clip": "open",
+  "asset_id": "D3A-0003",
+  "model": "Hanok Main House (Korean Hanok Village and Street)",
+  "path": "04_BUILDINGS/Houses/korean-hanok-village-and-street-hanok-main-house-58d31dd2.glb"
+ },
+ {
+  "clip": "close",
+  "asset_id": "D3A-0003",
+  "model": "Hanok Main House (Korean Hanok Village and Street)",
+  "path": "04_BUILDINGS/Houses/korean-hanok-village-and-street-hanok-main-house-58d31dd2.glb"
+ },
+ {
+  "clip": "base-spin",
+  "asset_id": "D3A-0008",
+  "model": "Paint Robot With Bell Atomiser (Car Factory Production Line)",
+  "path": "11_PROPS_RESOURCES/car-factory-production-line-paint-robot-with-bell-atom-aa171e75.glb"
+ },
+ {
+  "clip": "arm-swing",
+  "asset_id": "D3A-0008",
+  "model": "Paint Robot With Bell Atomiser (Car Factory Production Line)",
+  "path": "11_PROPS_RESOURCES/car-factory-production-line-paint-robot-with-bell-atom-aa171e75.glb"
+ },
+ {
+  "clip": "bell-spin",
+  "asset_id": "D3A-0008",
+  "model": "Paint Robot With Bell Atomiser (Car Factory Production Line)",
+  "path": "11_PROPS_RESOURCES/car-factory-production-line-paint-robot-with-bell-atom-aa171e75.glb"
  }
 ]
