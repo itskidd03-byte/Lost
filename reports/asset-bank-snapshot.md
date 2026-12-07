@@ -1,8 +1,8 @@
 # Asset memory bank snapshot
 
-Generated 2026-11-30T04:48:38.476Z by `tools/asset-bank/build-assets.mjs`.
+Generated 2026-12-07T04:49:36.356Z by `tools/asset-bank/build-assets.mjs`.
 
-- **492** indexed assets in **24250** files (619.8 MB)
+- **495** indexed assets in **24253** files (619.9 MB)
 - Storage budget: 620.0 MB — **budget reached, acquisition stopped**
 - Duplicates rejected: 0
 
@@ -10,7 +10,7 @@ Generated 2026-11-30T04:48:38.476Z by `tools/asset-bank/build-assets.mjs`.
 
 | Source | Assets | Size | Licence |
 | --- | ---: | ---: | --- |
-| 3dassets | 370 | 165.7 MB | CC0 1.0 |
+| 3dassets | 373 | 165.8 MB | CC0 1.0 |
 | polyhaven | 44 | 94.4 MB | CC0 1.0 |
 | ambientcg | 30 | 113.9 MB | CC0 1.0 |
 | kenney | 48 | 245.8 MB | CC0 1.0 |
@@ -23,10 +23,10 @@ Generated 2026-11-30T04:48:38.476Z by `tools/asset-bank/build-assets.mjs`.
 | `02_ANIMATIONS` | 0 | 0 | 15 |
 | `03_MILITARY` | 34 | 240 | 14 |
 | `04_BUILDINGS` | 51 | 3007 | 13 |
-| `05_CONSTRUCTION` | 2 | 2 | 13 |
+| `05_CONSTRUCTION` | 3 | 3 | 13 |
 | `06_FURNITURE` | 21 | 1333 | 11 |
 | `07_FOOD` | 33 | 1049 | 8 |
-| `08_ENVIRONMENT` | 69 | 3152 | 12 |
+| `08_ENVIRONMENT` | 71 | 3154 | 12 |
 | `09_TERRAIN` | 10 | 49 | 11 |
 | `10_ROADS_INFRASTRUCTURE` | 29 | 511 | 9 |
 | `11_PROPS_RESOURCES` | 68 | 1838 | 9 |
@@ -37,7 +37,7 @@ Generated 2026-11-30T04:48:38.476Z by `tools/asset-bank/build-assets.mjs`.
 
 ## This run
 
-- `3dassets`: downloaded=11, skipped_already_indexed=153, api=https://3dassets.dev/api/v1/assets, license=CC0 1.0 Universal (per-asset licence recorded), note=Fetched through the public discovery API; the CDN URL is immutable and cached, so each model is downloaded once.
+- `3dassets`: downloaded=3, skipped_already_indexed=121, api=https://3dassets.dev/api/v1/assets, license=CC0 1.0 Universal (per-asset licence recorded), note=Fetched through the public discovery API; the CDN URL is immutable and cached, so each model is downloaded once.
 - `polyhaven`: models=0, hdris=0, api=https://api.polyhaven.com, license=CC0 1.0 Universal
 - `ambientcg`: materials=0, license=CC0 1.0 Universal, note=1K JPG PBR sets, extracted; the zip is removed after successful extraction.
 - `kenney`: packs=0, license=CC0 1.0 Universal, note=Signed download links are requested per pack; the archive is extracted and then removed.

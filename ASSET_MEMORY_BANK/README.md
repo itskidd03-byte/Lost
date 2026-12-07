@@ -4,7 +4,7 @@ Permanent, reusable game-development asset warehouse. These are **actual files**
 (`.glb`, `.gltf`, PBR map sets, sprites, HUD art, audio, HDRIs), verified after
 download and indexed — not links.
 
-**492 assets · 24250 files · 619.8 MB** — all CC0 1.0
+**495 assets · 24253 files · 619.9 MB** — all CC0 1.0
 (public domain): free for commercial use, no attribution required.
 
 Start at `MEMORY_INDEX/catalog.csv` (one row per file: licence, creator, source
@@ -22,10 +22,10 @@ from the index by `tools/asset-bank/build-gallery.mjs`.
 | `02_ANIMATIONS` | 0 | 0 | 0.0 MB |
 | `03_MILITARY` | 34 | 240 | 19.8 MB |
 | `04_BUILDINGS` | 51 | 3007 | 86.5 MB |
-| `05_CONSTRUCTION` | 2 | 2 | 0.5 MB |
+| `05_CONSTRUCTION` | 3 | 3 | 0.5 MB |
 | `06_FURNITURE` | 21 | 1333 | 29.5 MB |
 | `07_FOOD` | 33 | 1049 | 19.0 MB |
-| `08_ENVIRONMENT` | 69 | 3152 | 127.6 MB |
+| `08_ENVIRONMENT` | 71 | 3154 | 127.8 MB |
 | `09_TERRAIN` | 10 | 49 | 46.6 MB |
 | `10_ROADS_INFRASTRUCTURE` | 29 | 511 | 8.1 MB |
 | `11_PROPS_RESOURCES` | 68 | 1838 | 89.4 MB |

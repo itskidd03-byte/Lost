@@ -217247,5 +217247,156 @@
   "summary": "A stackable tray of crushed flake ice as it comes off the plant, with a broken surface rather than a flat block, for topping a slab or packing a box.",
   "ai_generated": true,
   "dimensions_m": "0.686 x 0.262 x 0.486"
+ },
+ {
+  "asset_id": "D3A-0001",
+  "source": "3dassets",
+  "source_id": "36161",
+  "name": "Palace Wall Straight (Imperial China Palace and Garden)",
+  "category": "05_CONSTRUCTION",
+  "subcategory": "Structural Pieces",
+  "creator": "3D Assets",
+  "source_repository": "https://3dassets.dev/assets/imperial-china-palace-and-garden-palace-wall-straight-02b9fb76",
+  "download_url": "https://cdn.3dassets.dev/assets/36161/v1/model.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution_required": false,
+  "attribution_text": "",
+  "kind": "model",
+  "tags": [
+   "Historical",
+   "Stylized",
+   "Exterior",
+   "Modular"
+  ],
+  "files": [
+   {
+    "path": "05_CONSTRUCTION/Structural Pieces/imperial-china-palace-and-garden-palace-wall-straight-02b9fb76.glb",
+    "bytes": 11224,
+    "sha256": "c456a6a9db0b68f82a21e1fd36d7441f0175cff00d666e90a30d75ddf684dca1",
+    "status": "valid",
+    "triangles": 400,
+    "meshes": 3,
+    "materials": 3,
+    "textures": 0,
+    "animations": [],
+    "extensions": [
+     "KHR_mesh_quantization"
+    ],
+    "format": "glb"
+   }
+  ],
+  "bytes": 11224,
+  "formats": [
+   "glb"
+  ],
+  "polygons": 400,
+  "textures": "",
+  "animations": [],
+  "thumbnail": "05_CONSTRUCTION/Structural Pieces/imperial-china-palace-and-garden-palace-wall-straight-02b9fb76.thumb.webp",
+  "validation": "valid",
+  "summary": "A 4 m run of garden wall: a stone plinth, a lime plastered panel and a glazed tile capping course with a raised ridge tile.",
+  "ai_generated": true,
+  "dimensions_m": "4.1 x 2.78 x 0.66"
+ },
+ {
+  "asset_id": "D3A-0002",
+  "source": "3dassets",
+  "source_id": "36194",
+  "name": "Bamboo Clump (Imperial China Palace and Garden)",
+  "category": "08_ENVIRONMENT",
+  "subcategory": "",
+  "creator": "3D Assets",
+  "source_repository": "https://3dassets.dev/assets/imperial-china-palace-and-garden-bamboo-clump-66640906",
+  "download_url": "https://cdn.3dassets.dev/assets/36194/v1/model.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution_required": false,
+  "attribution_text": "",
+  "kind": "model",
+  "tags": [
+   "Historical",
+   "Stylized",
+   "Exterior"
+  ],
+  "files": [
+   {
+    "path": "08_ENVIRONMENT/imperial-china-palace-and-garden-bamboo-clump-66640906.glb",
+    "bytes": 88076,
+    "sha256": "c90745a27146e62e578746cf1451bad6c2c12c0a9baa19642a93769240b52d0a",
+    "status": "valid",
+    "triangles": 3246,
+    "meshes": 1,
+    "materials": 1,
+    "textures": 0,
+    "animations": [],
+    "extensions": [
+     "KHR_mesh_quantization"
+    ],
+    "format": "glb"
+   }
+  ],
+  "bytes": 88076,
+  "formats": [
+   "glb"
+  ],
+  "polygons": 3246,
+  "textures": "",
+  "animations": [],
+  "thumbnail": "08_ENVIRONMENT/imperial-china-palace-and-garden-bamboo-clump-66640906.thumb.webp",
+  "validation": "valid",
+  "summary": "A clump of nine bamboo culms with jointed stems and leaf sprays at the top, reaching about 4 m, for screening a wall or a corner.",
+  "ai_generated": true,
+  "dimensions_m": "1.735 x 4.322 x 2.098"
+ },
+ {
+  "asset_id": "D3A-0003",
+  "source": "3dassets",
+  "source_id": "36195",
+  "name": "Plum Tree In Blossom (Imperial China Palace and Garden)",
+  "category": "08_ENVIRONMENT",
+  "subcategory": "Trees",
+  "creator": "3D Assets",
+  "source_repository": "https://3dassets.dev/assets/imperial-china-palace-and-garden-plum-tree-in-blossom-b09709bd",
+  "download_url": "https://cdn.3dassets.dev/assets/36195/v1/model.glb",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution_required": false,
+  "attribution_text": "",
+  "kind": "model",
+  "tags": [
+   "Historical",
+   "Stylized",
+   "Exterior"
+  ],
+  "files": [
+   {
+    "path": "08_ENVIRONMENT/Trees/imperial-china-palace-and-garden-plum-tree-in-blossom-b09709bd.glb",
+    "bytes": 69576,
+    "sha256": "38a0bf68aa4f1b103a5b354186e4cdfb42b23b3981711c204d99f1cc4b2dd1a3",
+    "status": "valid",
+    "triangles": 1234,
+    "meshes": 4,
+    "materials": 4,
+    "textures": 0,
+    "animations": [],
+    "extensions": [
+     "KHR_mesh_quantization"
+    ],
+    "format": "glb"
+   }
+  ],
+  "bytes": 69576,
+  "formats": [
+   "glb"
+  ],
+  "polygons": 1234,
+  "textures": "",
+  "animations": [],
+  "thumbnail": "08_ENVIRONMENT/Trees/imperial-china-palace-and-garden-plum-tree-in-blossom-b09709bd.thumb.webp",
+  "validation": "valid",
+  "summary": "A plum tree in full blossom: a gnarled dark trunk on a mossed root plate, five swept limbs and five drifts of pink flower, about 3.6 m tall.",
+  "ai_generated": true,
+  "dimensions_m": "3.969 x 3.967 x 3.256"
  }
 ]

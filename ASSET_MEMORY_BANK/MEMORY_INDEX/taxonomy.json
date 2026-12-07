@@ -73,7 +73,7 @@
     "Bridges": 0,
     "Foundations": 0,
     "Pillars": 0,
-    "Structural Pieces": 2
+    "Structural Pieces": 3
   },
   "06_FURNITURE": {
     "Bedroom": 4,
@@ -101,7 +101,7 @@
     "_other": 3
   },
   "08_ENVIRONMENT": {
-    "Trees": 18,
+    "Trees": 19,
     "Bushes": 1,
     "Grass": 4,
     "Flowers": 0,
@@ -113,7 +113,7 @@
     "Cliffs": 0,
     "Caves": 1,
     "Forests": 0,
-    "_other": 39
+    "_other": 40
   },
   "09_TERRAIN": {
     "Dirt": 0,

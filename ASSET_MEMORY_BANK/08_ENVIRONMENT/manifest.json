@@ -1,8 +1,8 @@
 {
  "category": "08_ENVIRONMENT",
- "assets": 69,
- "files": 3152,
- "bytes": 133813400,
+ "assets": 71,
+ "files": 3154,
+ "bytes": 133971052,
  "subcategories": [
   "",
   "Bushes",
@@ -702,6 +702,26 @@
    "files": 1,
    "bytes": 38304,
    "thumbnail": "08_ENVIRONMENT/Trees/stylized-trees-and-rocks-kit-oak-mature-658d06b2.thumb.webp"
+  },
+  {
+   "asset_id": "D3A-0002",
+   "name": "Bamboo Clump (Imperial China Palace and Garden)",
+   "subcategory": "",
+   "kind": "model",
+   "license": "CC0 1.0 Universal",
+   "files": 1,
+   "bytes": 88076,
+   "thumbnail": "08_ENVIRONMENT/imperial-china-palace-and-garden-bamboo-clump-66640906.thumb.webp"
+  },
+  {
+   "asset_id": "D3A-0003",
+   "name": "Plum Tree In Blossom (Imperial China Palace and Garden)",
+   "subcategory": "Trees",
+   "kind": "model",
+   "license": "CC0 1.0 Universal",
+   "files": 1,
+   "bytes": 69576,
+   "thumbnail": "08_ENVIRONMENT/Trees/imperial-china-palace-and-garden-plum-tree-in-blossom-b09709bd.thumb.webp"
   }
  ]
 }
