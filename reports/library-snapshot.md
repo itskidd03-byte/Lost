@@ -1,6 +1,6 @@
 # Live library snapshot
 
-Fetched 2026-12-09T09:25:30.535Z from https://site-d460edd452c14327949ad468417abf82.freebuff.page.
+Fetched 2026-12-09T15:10:12.850Z from https://site-d460edd452c14327949ad468417abf82.freebuff.page.
 
 - Assets: 3465
 - Providers: wikimedia 1599, polyhaven 850, artic 641
