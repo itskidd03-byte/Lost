@@ -1,6 +1,6 @@
 # Asset memory bank snapshot
 
-Generated 2026-12-07T04:49:36.356Z by `tools/asset-bank/build-assets.mjs`.
+Generated 2026-12-14T05:25:14.880Z by `tools/asset-bank/build-assets.mjs`.
 
 - **495** indexed assets in **24253** files (619.9 MB)
 - Storage budget: 620.0 MB — **budget reached, acquisition stopped**
@@ -37,7 +37,7 @@ Generated 2026-12-07T04:49:36.356Z by `tools/asset-bank/build-assets.mjs`.
 
 ## This run
 
-- `3dassets`: downloaded=3, skipped_already_indexed=121, api=https://3dassets.dev/api/v1/assets, license=CC0 1.0 Universal (per-asset licence recorded), note=Fetched through the public discovery API; the CDN URL is immutable and cached, so each model is downloaded once.
+- `3dassets`: downloaded=0, skipped_already_indexed=24, api=https://3dassets.dev/api/v1/assets, license=CC0 1.0 Universal (per-asset licence recorded), note=Fetched through the public discovery API; the CDN URL is immutable and cached, so each model is downloaded once.
 - `polyhaven`: models=0, hdris=0, api=https://api.polyhaven.com, license=CC0 1.0 Universal
 - `ambientcg`: materials=0, license=CC0 1.0 Universal, note=1K JPG PBR sets, extracted; the zip is removed after successful extraction.
 - `kenney`: packs=0, license=CC0 1.0 Universal, note=Signed download links are requested per pack; the archive is extracted and then removed.

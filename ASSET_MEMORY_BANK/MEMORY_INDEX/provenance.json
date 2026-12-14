@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T04:49:36.123Z",
+ "generated": "2026-12-14T05:25:14.786Z",
  "policy": {
   "licences": [
    "CC0 1.0",
@@ -61,16 +61,16 @@
  "runs": [
   {
    "source": "3dassets",
-   "at": "2026-12-07T04:49:34.390Z",
-   "downloaded": 3,
-   "skipped_already_indexed": 121,
+   "at": "2026-12-14T05:25:13.534Z",
+   "downloaded": 0,
+   "skipped_already_indexed": 24,
    "api": "https://3dassets.dev/api/v1/assets",
    "license": "CC0 1.0 Universal (per-asset licence recorded)",
    "note": "Fetched through the public discovery API; the CDN URL is immutable and cached, so each model is downloaded once."
   },
   {
    "source": "polyhaven",
-   "at": "2026-12-07T04:49:34.390Z",
+   "at": "2026-12-14T05:25:13.535Z",
    "models": 0,
    "hdris": 0,
    "api": "https://api.polyhaven.com",
@@ -78,14 +78,14 @@
   },
   {
    "source": "ambientcg",
-   "at": "2026-12-07T04:49:35.955Z",
+   "at": "2026-12-14T05:25:14.720Z",
    "materials": 0,
    "license": "CC0 1.0 Universal",
    "note": "1K JPG PBR sets, extracted; the zip is removed after successful extraction."
   },
   {
    "source": "kenney",
-   "at": "2026-12-07T04:49:35.955Z",
+   "at": "2026-12-14T05:25:14.720Z",
    "packs": 0,
    "license": "CC0 1.0 Universal",
    "note": "Signed download links are requested per pack; the archive is extracted and then removed."
